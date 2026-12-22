@@ -1,0 +1,28 @@
+html {
+  background: #f6f9fc;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(40, 120, 208, .22);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #fff;
+  background: #2878d0;
+}
